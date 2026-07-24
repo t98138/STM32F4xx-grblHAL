@@ -1,0 +1,22 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "clion-f407-8mhz",
+      "displayName": "STM32F407VET6 8 MHz grblHAL (ARM GCC)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build-clion",
+      "toolchainFile": "${sourceDir}/cmake/arm-none-eabi.cmake",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "clion-f407-8mhz",
+      "configurePreset": "clion-f407-8mhz",
+      "jobs": 8
+    }
+  ]
+}

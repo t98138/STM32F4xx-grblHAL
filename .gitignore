@@ -24,15 +24,16 @@ $RECYCLE.BIN/
 # Eclipse folders
 .settings
 
+# CLion project metadata
+.idea/
+
 # Build folder
 build
+build-clion/
+cmake-build-*/
 .pio/
 
-#
-# =========================
-# Operating System Files
-# =========================
-
+# Operating system and editor files
 .vscode/settings.json
 .vscode/c_cpp_properties.json
 *.code-workspace
