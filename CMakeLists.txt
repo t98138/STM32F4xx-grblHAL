@@ -61,9 +61,14 @@ target_compile_options(grblhal PRIVATE
     -mfloat-abi=hard
     -ffunction-sections
     -fdata-sections
-    -Og
-    -g3
     -include "${CMAKE_CURRENT_SOURCE_DIR}/Inc/my_machine_clion.h"
+
+    # Debug：保留源码和调试信息，适合 CLion 断点、单步调试。
+    $<$<CONFIG:Debug>:-Og>
+    $<$<CONFIG:Debug>:-g3>
+    # Release：优化代码体积并关闭调试信息，适合正式烧录。
+    $<$<CONFIG:Release>:-Os>
+    $<$<CONFIG:Release>:-g0>
 )
 
 target_link_options(grblhal PRIVATE
