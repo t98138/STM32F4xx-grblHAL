@@ -30,6 +30,7 @@ $RECYCLE.BIN/
 # Build folder
 build
 build-clion/
+build-clion-release/
 cmake-build-*/
 .pio/
 

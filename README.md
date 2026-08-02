@@ -11,7 +11,7 @@ Loosely based on code from robomechs [6-AXIS-USBCNC-GRBL](https://github.com/rob
 当前配置文件：
 
 - `CMakeLists.txt`：选择 STM32F407xx、Cortex-M4、启动文件和链接脚本。
-- `CMakePresets.json`：CLion/CMake 预设 `clion-f407-8mhz`。
+- `CMakePresets.json`：Debug 预设 `clion-f407-8mhz` 和 Release 预设 `clion-f407-8mhz-release`。
 - `cmake/arm-none-eabi.cmake`：ARM GCC 工具链。
 - `Inc/my_machine_clion.h`：本地功能开关。
 - `build-clion/`：生成的构建文件，不应提交到 Git。
@@ -20,10 +20,14 @@ Loosely based on code from robomechs [6-AXIS-USBCNC-GRBL](https://github.com/rob
 
 ```bash
 cmake --preset clion-f407-8mhz
-cmake --build --preset clion-f407-8mhz
+cmake --build build-clion
+
+# 正式版本
+cmake --preset clion-f407-8mhz-release
+cmake --build build-clion-release
 ```
 
-生成文件位于 `build-clion/`：
+Debug 生成文件位于 `build-clion/`，Release 生成文件位于 `build-clion-release/`：
 
 ```text
 grblhal.elf   调试和GDB使用
