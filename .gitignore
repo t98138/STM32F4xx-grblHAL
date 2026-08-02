@@ -21,9 +21,6 @@ $RECYCLE.BIN/
 # Subversion folders
 .svn
 
-# Eclipse folders
-.settings
-
 # CLion project metadata
 .idea/
 
@@ -32,10 +29,8 @@ build
 build-clion/
 build-clion-release/
 cmake-build-*/
-.pio/
 
 # Operating system and editor files
 .vscode/settings.json
 .vscode/c_cpp_properties.json
 *.code-workspace
-platformio.local.ini
